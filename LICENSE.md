@@ -1,4 +1,4 @@
-# 
+# Advanced DaVinci Resolve for PC addons is the best DaVinci Resolve for PC addons with title-animation and EQ. Safe, reliable, and optimized for maximum performance.
 
 
 
